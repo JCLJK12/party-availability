@@ -1,3 +1,3 @@
 # party-availability
 
-sgsgsgsgs
+Can't come
